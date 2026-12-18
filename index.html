@@ -72,15 +72,25 @@ button{font-family:inherit}
     </sc-if>
     <div style="display:flex; align-items:center; gap:10px; flex:none;">
       <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}">
-      <label data-no-tr="" style="position:relative; display:flex; align-items:center;">
-        <span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0);">Language</span>
-        <select data-no-tr="" aria-label="Language" value="{{ lang }}" onChange="{{ setLang }}" style="-webkit-appearance:none; appearance:none; height:44px; padding:0 30px 0 14px; border-radius:999px; border:1px solid rgba(17,17,24,0.22); background:transparent url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%231F3A9A' stroke-width='1.5'/%3E%3C/svg%3E&quot;) no-repeat right 12px center; color:#1F3A9A; font-family:Geist,Manrope,sans-serif; font-size:13px; font-weight:600; letter-spacing:0.06em; cursor:pointer;">
-          <option value="en">EN</option>
-          <option value="sv">SV</option>
-          <option value="no">NO</option>
-          <option value="da">DA</option>
-        </select>
-      </label>
+      <div data-no-tr="" data-lang-menu="" style="position:relative;">
+        <button onClick="{{ toggleLang }}" aria-label="Language" aria-haspopup="listbox" aria-expanded="{{ langOpenA }}" style="height:44px; padding:0 12px 0 10px; border-radius:999px; border:1px solid rgba(17,17,24,0.22); background:transparent; color:#1F3A9A; cursor:pointer; display:flex; align-items:center; gap:8px; font-family:Geist,Manrope,sans-serif; font-size:13px; font-weight:600; letter-spacing:0.06em; transition:border-color .25s, background .25s;" style-hover="border-color:#1F3A9A; background:#FFFFFF">
+          <img src="{{ langCur.flag }}" alt="" width="22" height="16" style="width:22px; height:16px; border-radius:3px; object-fit:cover; box-shadow:0 0 0 1px rgba(17,17,24,0.12); display:block;">
+          <span>{{ langCur.t }}</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" style="transform:rotate({{ langRot }}); transition:transform .25s;"><path d="M1 1l4 4 4-4" stroke="#1F3A9A" stroke-width="1.5"></path></svg>
+        </button>
+        <sc-if value="{{ langOpen }}" hint-placeholder-val="{{ false }}">
+          <div role="listbox" aria-label="Language" style="position:absolute; top:calc(100% + 8px); right:0; min-width:184px; padding:6px; background:#FFFFFF; border:1px solid rgba(31,58,154,0.14); border-radius:16px; box-shadow:0 18px 40px -18px rgba(17,24,60,0.35); z-index:60; display:flex; flex-direction:column; gap:2px;">
+            <sc-for list="{{ langBtns }}" as="b" hint-placeholder-count="4">
+              <button role="option" aria-selected="{{ b.on }}" onClick="{{ b.onClick }}" style="display:flex; align-items:center; gap:12px; width:100%; padding:10px 12px; border:0; border-radius:10px; background:{{ b.mbg }}; color:#1F3A9A; cursor:pointer; font-family:Geist,Manrope,sans-serif; font-size:14px; text-align:left;" style-hover="background:#EEF2FC">
+                <img src="{{ b.flag }}" alt="" width="22" height="16" style="width:22px; height:16px; border-radius:3px; object-fit:cover; box-shadow:0 0 0 1px rgba(17,17,24,0.12); flex:none;">
+                <span style="font-weight:600; letter-spacing:0.06em; width:24px;">{{ b.t }}</span>
+                <span style="flex:1; color:#4A5170;">{{ b.name }}</span>
+                <span style="color:#C9A24B; opacity:{{ b.tick }};">✓</span>
+              </button>
+            </sc-for>
+          </div>
+        </sc-if>
+      </div>
       </sc-if>
       <button onClick="{{ openCart }}" aria-label="Open bag" style="height:44px; padding:0 14px; border-radius:999px; border:1px solid rgba(17,17,24,0.22); background:transparent; color:#1F3A9A; cursor:pointer; display:flex; align-items:center; gap:8px; font-family:Geist,Manrope,sans-serif; transition:border-color .25s, background .25s;" style-hover="border-color:#1F3A9A; background:#FFFFFF">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none" style="flex:none;"><path d="M3.5 6h11l-.8 9.2a1 1 0 0 1-1 .8H5.3a1 1 0 0 1-1-.8z" style="stroke:currentColor; stroke-width:1.4; stroke-linejoin:round;"></path><path d="M6.5 6V5a2.5 2.5 0 0 1 5 0v1" style="stroke:currentColor; stroke-width:1.4; stroke-linecap:round;"></path></svg>
@@ -105,9 +115,9 @@ button{font-family:inherit}
     <a href="#story" onClick="{{ goStory }}" style="font-family:Fraunces,serif; font-weight:300; font-size:44px; color:#FFFFFF; padding:14px 0; border-bottom:1px solid rgba(201,162,75,0.25);">Our Story</a>
     <a href="#faq" onClick="{{ goFaq }}" style="font-family:Fraunces,serif; font-weight:300; font-size:44px; color:#FFFFFF; padding:14px 0; border-bottom:1px solid rgba(201,162,75,0.25);">FAQ &amp; <em>Contact</em></a>
     <a href="#order" onClick="{{ goOrder }}" style="margin-top:28px; display:flex; align-items:center; justify-content:center; gap:10px; padding:16px 24px; border-radius:999px; background:#FFFFFF; color:#1F3A9A; font-family:Geist,Manrope,sans-serif; font-size:16px; font-weight:600; letter-spacing:-0.01em; transition:background .25s, box-shadow .25s, transform .25s, gap .25s, padding .25s;" style-hover="background:#FFFFFF; color:#1F3A9A; transform:translateY(-1px); box-shadow:0 0 0 4px rgba(201,162,75,0.22); gap:14px; padding-right:20px">Pre-order now<svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex:none;"><path d="M3 8h10M9 4l4 4-4 4" style="stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round;"></path></svg></a>
-    <div data-no-tr="" role="group" aria-label="Language" style="display:flex; gap:8px; margin-top:28px;">
+    <div data-no-tr="" role="group" aria-label="Language" style="display:flex; gap:8px; margin-top:28px; max-width:420px;">
       <sc-for list="{{ langBtns }}" as="b" hint-placeholder-count="4">
-        <button onClick="{{ b.onClick }}" aria-pressed="{{ b.on }}" style="min-width:56px; height:44px; padding:0 14px; border-radius:999px; border:1px solid {{ b.bd }}; background:{{ b.bg }}; color:{{ b.fg }}; font-family:Geist,Manrope,sans-serif; font-size:13px; font-weight:600; letter-spacing:0.08em; cursor:pointer;">{{ b.t }}</button>
+        <button onClick="{{ b.onClick }}" aria-pressed="{{ b.on }}" style="flex:1 1 0; min-width:0; height:44px; padding:0 8px; border-radius:999px; border:1px solid {{ b.bd }}; background:{{ b.bg }}; color:{{ b.fg }}; font-family:Geist,Manrope,sans-serif; font-size:13px; font-weight:600; letter-spacing:0.08em; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px;"><img src="{{ b.flag }}" alt="" width="20" height="14" style="width:20px; height:14px; border-radius:2px; object-fit:cover; box-shadow:0 0 0 1px rgba(255,255,255,0.35);">{{ b.t }}</button>
       </sc-for>
     </div>
     <img src="assets/floral-mark.png" alt="" style="width:120px; margin-top:auto; padding-top:32px;">
@@ -928,7 +938,14 @@ class Component extends DCLogic {
     clearInterval(this.t); clearTimeout(this.heroT); this.clearIntro(); this.io && this.io.disconnect();
     document.documentElement.style.overflow = '';
     this.i18nObs && this.i18nObs.disconnect();
+    document.removeEventListener('pointerdown', this.onDocDown); document.removeEventListener('keydown', this.onLangKey);
   }
+  static LANGS = [
+    ['en', 'English', 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" preserveAspectRatio="none"><clipPath id="c"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#c)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg>')],
+    ['sv', 'Svenska', 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 10" preserveAspectRatio="none"><rect width="16" height="10" fill="#006AA7"/><rect x="5" width="2" height="10" fill="#FECC00"/><rect y="4" width="16" height="2" fill="#FECC00"/></svg>')],
+    ['no', 'Norsk', 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 16" preserveAspectRatio="none"><rect width="22" height="16" fill="#BA0C2F"/><rect x="6" width="4" height="16" fill="#fff"/><rect y="6" width="22" height="4" fill="#fff"/><rect x="7" width="2" height="16" fill="#00205B"/><rect y="7" width="22" height="2" fill="#00205B"/></svg>')],
+    ['da', 'Dansk', 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 28" preserveAspectRatio="none"><rect width="37" height="28" fill="#C8102E"/><rect x="12" width="4" height="28" fill="#fff"/><rect y="12" width="37" height="4" fill="#fff"/></svg>')],
+  ];
   // ---- Language layer: EN source text, SV / NO / DA from i18n.json -------------------------------
   i18nInit() {
     const ok = ['en', 'sv', 'no', 'da'], q = new URLSearchParams(location.search);
@@ -936,6 +953,10 @@ class Component extends DCLogic {
     if (!ok.includes(L)) { try { L = localStorage.getItem('tasteOstraLang'); } catch (e) {} }
     if (!ok.includes(L)) L = 'en';
     this.i18n = { lang: 'en', data: null, rules: [], orig: new WeakMap(), last: new WeakMap(), attrs: new WeakMap() };
+    this.onDocDown = e => { if (this.state.langOpen && !e.target.closest('[data-lang-menu]')) this.setState({ langOpen: false }); };
+    document.addEventListener('pointerdown', this.onDocDown);
+    this.onLangKey = e => { if (e.key === 'Escape' && this.state.langOpen) this.setState({ langOpen: false }); };
+    document.addEventListener('keydown', this.onLangKey);
     this.i18nObs = new MutationObserver(ms => {
       if (!this.i18n.data || this.i18n.lang === 'en' && !this.i18n.used) return;
       for (const m of ms) {
@@ -1202,7 +1223,10 @@ class Component extends DCLogic {
       intro: s.intro ? this.renderIntro() : null,
       toggleMenu: () => this.setState(st => ({ menuOpen: !st.menuOpen })),
       lang: s.lang || 'en', setLang: e => this.applyLang(e.target.value),
-      langBtns: ['en', 'sv', 'no', 'da'].map(k => { const on = (s.lang || 'en') === k; return { t: k.toUpperCase(), on: on ? 'true' : 'false', bd: on ? '#C9A24B' : 'rgba(255,255,255,0.4)', bg: on ? '#FFFFFF' : 'transparent', fg: on ? '#1F3A9A' : '#FFFFFF', onClick: () => this.applyLang(k) }; }),
+      langBtns: C.LANGS.map(([k, name, flag]) => { const on = (s.lang || 'en') === k; return { t: k.toUpperCase(), name, flag, on: on ? 'true' : 'false', tick: on ? 1 : 0, mbg: on ? '#F4F6FD' : 'transparent', bd: on ? '#C9A24B' : 'rgba(255,255,255,0.4)', bg: on ? '#FFFFFF' : 'transparent', fg: on ? '#1F3A9A' : '#FFFFFF', onClick: () => { this.setState({ langOpen: false }); this.applyLang(k); } }; }),
+      langCur: (() => { const L = C.LANGS.find(x => x[0] === (s.lang || 'en')); return { t: L[0].toUpperCase(), flag: L[2] }; })(),
+      langOpen: !!s.langOpen, langOpenA: s.langOpen ? 'true' : 'false', langRot: s.langOpen ? '180deg' : '0deg',
+      toggleLang: () => this.setState(st => ({ langOpen: !st.langOpen })),
       goTop: this.go('top'), goRolls: this.go('rolls'), goStory: this.go('story'), goFaq: this.go('faq'), goOrder: this.go('order'),
       gallery, main: G[s.img], g0: gallery[0], g1: gallery[1], g2: gallery[2], g3: gallery[3],
       gOp0: s.img === 0 ? 1 : 0, gOp1: s.img === 1 ? 1 : 0, gOp2: s.img === 2 ? 1 : 0, gOp3: s.img === 3 ? 1 : 0,
