@@ -1,0 +1,1384 @@
+{
+"dict": {
+"Menu": {
+"sv": "Meny",
+"no": "Meny",
+"da": "Menu"
+},
+"Open bag": {
+"sv": "Öppna kassen",
+"no": "Åpne handlekurven",
+"da": "Åbn kurven"
+},
+"TASTE Östra home": {
+"sv": "TASTE Östra start",
+"no": "TASTE Östra hjem",
+"da": "TASTE Östra forside"
+},
+"TASTE Östra seal": {
+"sv": "TASTE Östra sigill",
+"no": "TASTE Östra segl",
+"da": "TASTE Östra segl"
+},
+"The Rolls": {
+"sv": "Bullarna",
+"no": "Bollene",
+"da": "Bollerne"
+},
+"Our Story": {
+"sv": "Vår historia",
+"no": "Vår historie",
+"da": "Vores historie"
+},
+"FAQ & Contact": {
+"sv": "Frågor & kontakt",
+"no": "Spørsmål & kontakt",
+"da": "Spørgsmål & kontakt"
+},
+"FAQ &": {
+"sv": "Frågor &",
+"no": "Spørsmål &",
+"da": "Spørgsmål &"
+},
+"Contact": {
+"sv": "Kontakt",
+"no": "Kontakt",
+"da": "Kontakt"
+},
+"FAQ": {
+"sv": "Frågor",
+"no": "Spørsmål",
+"da": "Spørgsmål"
+},
+"Pre-order now": {
+"sv": "Förbeställ nu",
+"no": "Forhåndsbestill nå",
+"da": "Forudbestil nu"
+},
+"Language": {
+"sv": "Språk",
+"no": "Språk",
+"da": "Sprog"
+},
+"Swedish kanelbullar,": {
+"sv": "Svenska kanelbullar,",
+"no": "Svenske kanelboller,",
+"da": "Svenske kanelboller,"
+},
+"knotted by hand": {
+"sv": "knutna för hand",
+"no": "knyttet for hånd",
+"da": "knyttet i hånden"
+},
+"crowned in pearl sugar.": {
+"sv": "krönta med pärlsocker.",
+"no": "kronet med perlesukker.",
+"da": "kronet med perlesukker."
+},
+"crowned in pearl sugar.": {
+"sv": "krönta med pärlsocker.",
+"no": "kronet med perlesukker.",
+"da": "kronet med perlesukker."
+},
+"Six hand-knotted cinnamon knots in a gift box that opens like a bouquet. Baked fresh in Klang Valley for each weekend drop, and made to be given.": {
+"sv": "Sex handknutna kanelknutar i en presentask som öppnas som en bukett. Nybakade i Klang Valley till varje helgsläpp – och gjorda för att ges bort.",
+"no": "Seks håndknyttede kanelknuter i en gaveeske som åpnes som en bukett. Nybakt i Klang Valley til hvert helgeslipp – og laget for å gis bort.",
+"da": "Seks håndknyttede kanelknuder i en gaveæske, der åbner sig som en buket. Friskbagt i Klang Valley til hvert weekend-drop – og lavet til at blive givet væk."
+},
+"DAYS": {
+"sv": "DAGAR",
+"no": "DAGER",
+"da": "DAGE"
+},
+"HRS": {
+"sv": "TIM",
+"no": "TIM",
+"da": "TIM"
+},
+"MIN": {
+"sv": "MIN",
+"no": "MIN",
+"da": "MIN"
+},
+"Now ordering for": {
+"sv": "Du beställer nu till",
+"no": "Du bestiller nå til",
+"da": "Du bestiller nu til"
+},
+"· gift box of six": {
+"sv": "· presentask med sex",
+"no": "· gaveeske med seks",
+"da": "· gaveæske med seks"
+},
+"Limited": {
+"sv": "Begränsat",
+"no": "Begrenset",
+"da": "Begrænset"
+},
+"stock": {
+"sv": "lager",
+"no": "lager",
+"da": "lager"
+},
+"Made to be given": {
+"sv": "Gjord för att ges bort",
+"no": "Laget for å gis bort",
+"da": "Lavet til at blive givet"
+},
+"Close-up · pearl sugar on a hand-tied knot": {
+"sv": "Närbild · pärlsocker på en handknuten knut",
+"no": "Nærbilde · perlesukker på en håndknyttet knute",
+"da": "Nærbillede · perlesukker på en håndbunden knude"
+},
+"Ready to gift · ribbon & tag": {
+"sv": "Redo att ge bort · band & etikett",
+"no": "Klar til å gi bort · bånd & lapp",
+"da": "Klar til at give · bånd & mærkat"
+},
+"Signature navy gift box · gold ribbon": {
+"sv": "Marinblå presentask · guldband",
+"no": "Marineblå gaveeske · gullbånd",
+"da": "Marineblå gaveæske · guldbånd"
+},
+"The six, nestled in cornflower-blue liners": {
+"sv": "De sex, bäddade i blåklintsblå formar",
+"no": "De seks, lagt i kornblomstblå former",
+"da": "De seks, lagt i kornblomstblå forme"
+},
+"Hand-knotted": {
+"sv": "Handknutna",
+"no": "Håndknyttet",
+"da": "Håndknyttet"
+},
+"Swedish pearl sugar": {
+"sv": "Svenskt pärlsocker",
+"no": "Svensk perlesukker",
+"da": "Svensk perlesukker"
+},
+"Cardamom & cinnamon butter": {
+"sv": "Kardemumma & kanelsmör",
+"no": "Kardemomme & kanelsmør",
+"da": "Kardemomme & kanelsmør"
+},
+"Baked fresh each drop": {
+"sv": "Nybakat till varje släpp",
+"no": "Nybakt til hvert slipp",
+"da": "Friskbagt til hvert drop"
+},
+"Klang Valley": {
+"sv": "Klang Valley",
+"no": "Klang Valley",
+"da": "Klang Valley"
+},
+"Baked in small batches": {
+"sv": "Bakat i små satser",
+"no": "Bakt i små porsjoner",
+"da": "Bagt i små portioner"
+},
+"The anatomy of a kanelbulle": {
+"sv": "En kanelbulles anatomi",
+"no": "En kanelbolles anatomi",
+"da": "En kanelbolles anatomi"
+},
+"The anatomy of a": {
+"sv": "Anatomin hos en",
+"no": "Anatomien til en",
+"da": "Anatomien i en"
+},
+"kanelbulle": {
+"sv": "kanelbulle",
+"no": "kanelbolle",
+"da": "kanelbolle"
+},
+"En kanelbulles anatomi": {
+"sv": "",
+"no": "Svensk: en kanelbulles anatomi",
+"da": "Svensk: en kanelbulles anatomi"
+},
+"Inside the box · Nº 01–03": {
+"sv": "I asken · Nº 01–03",
+"no": "I esken · Nº 01–03",
+"da": "I æsken · Nº 01–03"
+},
+"A single kanelbulle, close up": {
+"sv": "En kanelbulle i närbild",
+"no": "En kanelbolle i nærbilde",
+"da": "En kanelbolle i nærbillede"
+},
+"Hand-knotted, one by one": {
+"sv": "Knuten för hand, en och en",
+"no": "Håndknyttet, én etter én",
+"da": "Håndknyttet, én ad gangen"
+},
+"Each bun is stretched, twisted and knotted by hand, never machine-cut.": {
+"sv": "Varje bulle sträcks, tvinnas och knyts för hand – aldrig maskinskuren.",
+"no": "Hver bolle strekkes, tvinnes og knytes for hånd – aldri maskinskåret.",
+"da": "Hver bolle strækkes, snoes og knyttes i hånden – aldrig maskinskåret."
+},
+"Imported pärlsocker that stays crisp and never melts.": {
+"sv": "Importerat pärlsocker som håller sig krispigt och aldrig smälter.",
+"no": "Importert pärlsocker (perlesukker) som holder seg sprøtt og aldri smelter.",
+"da": "Importeret pärlsocker (perlesukker), der forbliver sprødt og aldrig smelter."
+},
+"Freshly ground cardamom in the dough, cinnamon butter laminated through every layer.": {
+"sv": "Nymald kardemumma i degen och kanelsmör inbakat i varje lager.",
+"no": "Nykvernet kardemomme i deigen og kanelsmør i hvert lag.",
+"da": "Friskkværnet kardemomme i dejen og kanelsmør i hvert lag."
+},
+"Show Hand-knotted, one by one": {
+"sv": "Visa Knuten för hand",
+"no": "Vis Håndknyttet",
+"da": "Vis Håndknyttet"
+},
+"Show Swedish pearl sugar": {
+"sv": "Visa Svenskt pärlsocker",
+"no": "Vis Svensk perlesukker",
+"da": "Vis Svensk perlesukker"
+},
+"Show Cardamom & cinnamon butter": {
+"sv": "Visa Kardemumma & kanelsmör",
+"no": "Vis Kardemomme & kanelsmør",
+"da": "Vis Kardemomme & kanelsmør"
+},
+"What goes into every bun": {
+"sv": "Det här finns i varje bulle",
+"no": "Dette er i hver bolle",
+"da": "Det er der i hver bolle"
+},
+"Our Story · Vår historia": {
+"sv": "Vår historia",
+"no": "Vår historie · Vår historia",
+"da": "Vores historie · Vår historia"
+},
+"Sweden,": {
+"sv": "Sverige,",
+"no": "Sverige,",
+"da": "Sverige,"
+},
+"meet the East.": {
+"sv": "möt Östern.",
+"no": "møt Østen.",
+"da": "mød Østen."
+},
+"Close-up of a kanelbulle beside the gift box": {
+"sv": "Närbild av en kanelbulle bredvid presentasken",
+"no": "Nærbilde av en kanelbolle ved siden av gaveesken",
+"da": "Nærbillede af en kanelbolle ved siden af gaveæsken"
+},
+"Swedish,": {
+"sv": "Svenska,",
+"no": "Svensk,",
+"da": "Svensk,"
+},
+"adj.": {
+"sv": "adj.",
+"no": "adj.",
+"da": "adj."
+},
+"— eastern. The bakery’s name, and its whole idea: a Swedish tradition, made at home in the East.": {
+"sv": "– östra. Bageriets namn och hela idén: en svensk tradition, hemma i Östern.",
+"no": "– østre. Bakeriets navn og hele ideen: en svensk tradisjon, laget hjemme i Østen.",
+"da": "– østre. Bageriets navn og hele idéen: en svensk tradition, lavet hjemme i Østen."
+},
+"Cornflower and lotus": {
+"sv": "Blåklint och lotus",
+"no": "Kornblomst og lotus",
+"da": "Kornblomst og lotus"
+},
+"Cornflower": {
+"sv": "Blåklint",
+"no": "Kornblomst",
+"da": "Kornblomst"
+},
+"— Sweden": {
+"sv": "– Sverige",
+"no": "– Sverige",
+"da": "– Sverige"
+},
+"Lotus": {
+"sv": "Lotus",
+"no": "Lotus",
+"da": "Lotus"
+},
+"— Kelantan": {
+"sv": "– Kelantan",
+"no": "– Kelantan",
+"da": "– Kelantan"
+},
+"or Che Puan Sofie, fika was never a coffee break. It was the pause in the afternoon when the kitchen smelled of cardamom, the kettle went on, and everyone sat down — a habit carried from her Swedish roots into every home she has made since.": {
+"sv": "ör Che Puan Sofie var fika aldrig bara en kaffepaus. Det var stunden på eftermiddagen när köket doftade kardemumma, vattenkokaren sattes på och alla satte sig – en vana från hennes svenska rötter som följt med till varje hem hon skapat sedan dess.",
+"no": "or Che Puan Sofie var fika aldri bare en kaffepause. Det var stunden på ettermiddagen da kjøkkenet duftet av kardemomme, vannkokeren ble satt på og alle satte seg ned – en vane fra hennes svenske røtter, båret med inn i hvert hjem hun har skapt siden.",
+"da": "or Che Puan Sofie var fika aldrig bare en kaffepause. Det var pausen om eftermiddagen, når køkkenet duftede af kardemomme, elkedlen blev tændt og alle satte sig – en vane fra hendes svenske rødder, båret med ind i hvert hjem, hun har skabt siden."
+},
+"Living in Klang Valley, she couldn’t find one that tasted like home. So she started baking them herself — for family, then friends, then friends of friends asking for a box of their own.": {
+"sv": "I Klang Valley hittade hon ingen som smakade som hemma. Så hon började baka dem själv – åt familjen, sedan vänner och sedan vänners vänner som ville ha en egen ask.",
+"no": "I Klang Valley fant hun ingen som smakte som hjemme. Så hun begynte å bake dem selv – til familien, så venner, og så venners venner som ville ha sin egen eske.",
+"da": "I Klang Valley kunne hun ikke finde nogen, der smagte som hjemme. Så hun begyndte selv at bage dem – til familien, så til venner og så til venners venner, der ville have deres egen æske."
+},
+"The bun at the centre of it was always the kanelbulle: soft, barely sweet, knotted rather than rolled, finished with a scatter of pearl sugar that stays crisp. No frosting. No shortcuts. Just good butter, real cardamom, and time.": {
+"sv": "I centrum stod alltid kanelbullen: mjuk, knappt söt, knuten snarare än rullad och toppad med pärlsocker som förblir krispigt. Ingen glasyr. Inga genvägar. Bara gott smör, äkta kardemumma och tid.",
+"no": "I sentrum sto alltid kanelbollen: myk, knapt søt, knyttet heller enn rullet og drysset med perlesukker som forblir sprøtt. Ingen glasur. Ingen snarveier. Bare godt smør, ekte kardemomme og tid.",
+"da": "I centrum stod altid kanelbollen: blød, knap sød, knyttet frem for rullet og drysset med perlesukker, der forbliver sprødt. Ingen glasur. Ingen genveje. Bare godt smør, ægte kardemomme og tid."
+},
+"TASTE Östra is that box, made properly: a Swedish recipe kept honest, baked in small batches here in the East, and boxed to be given — the way fika is meant to be shared.": {
+"sv": "TASTE Östra är den asken, gjord ordentligt: ett ärligt svenskt recept, bakat i små satser här i Östern och packat för att ges bort – så som fika är tänkt att delas.",
+"no": "TASTE Östra er den esken, gjort skikkelig: en ærlig svensk oppskrift, bakt i små porsjoner her i Østen og pakket for å gis bort – slik fika er ment å deles.",
+"da": "TASTE Östra er den æske, lavet ordentligt: en ærlig svensk opskrift, bagt i små portioner her i Østen og pakket til at blive givet – sådan som fika er ment at blive delt."
+},
+"“A kanelbulle should be eaten slowly, with someone you like. That’s the whole recipe — the rest is just butter and patience.”": {
+"sv": "”En kanelbulle ska ätas långsamt, med någon man tycker om. Det är hela receptet – resten är bara smör och tålamod.”",
+"no": "«En kanelbolle skal spises sakte, sammen med noen du liker. Det er hele oppskriften – resten er bare smør og tålmodighet.»",
+"da": "»En kanelbolle skal spises langsomt, sammen med en, man holder af. Det er hele opskriften – resten er bare smør og tålmodighed.«"
+},
+"Che Puan Sofie · Founder": {
+"sv": "Che Puan Sofie · Grundare",
+"no": "Che Puan Sofie · Grunnlegger",
+"da": "Che Puan Sofie · Stifter"
+},
+"The Rolls · Drop 01": {
+"sv": "Bullarna · Drop 01",
+"no": "Bollene · Drop 01",
+"da": "Bollerne · Drop 01"
+},
+"The Signature": {
+"sv": "The Signature",
+"no": "The Signature",
+"da": "The Signature"
+},
+"Six": {
+"sv": "Six",
+"no": "Six",
+"da": "Six"
+},
+"Traditional Swedish cinnamon knots: an enriched cardamom dough, laminated with cinnamon butter, twisted by hand and finished with Swedish pearl sugar. Never frosted, never cloying.": {
+"sv": "Traditionella svenska kanelknutar: en matig kardemummadeg med kanelsmör, tvinnad för hand och toppad med svenskt pärlsocker. Aldrig glaserad, aldrig för söt.",
+"no": "Tradisjonelle svenske kanelknuter: en fyldig kardemommedeig med kanelsmør, tvunnet for hånd og toppet med svensk perlesukker. Aldri glasert, aldri for søt.",
+"da": "Traditionelle svenske kanelknuder: en fyldig kardemommedej med kanelsmør, snoet i hånden og toppet med svensk perlesukker. Aldrig glaseret, aldrig for sød."
+},
+"/ box of 6 kanelbullar": {
+"sv": "/ ask med 6 kanelbullar",
+"no": "/ eske med 6 kanelboller",
+"da": "/ æske med 6 kanelboller"
+},
+"In the box": {
+"sv": "I asken",
+"no": "I esken",
+"da": "I æsken"
+},
+"6 kanelbullar · signature gift box with gold ribbon · card with your hand-written message": {
+"sv": "6 kanelbullar · presentask med guldband · kort med ditt handskrivna meddelande",
+"no": "6 kanelboller · gaveeske med gullbånd · kort med din håndskrevne hilsen",
+"da": "6 kanelboller · gaveæske med guldbånd · kort med din håndskrevne hilsen"
+},
+"Inside": {
+"sv": "Innehåll",
+"no": "Innhold",
+"da": "Indhold"
+},
+"Wheat flour, butter, milk, egg, cane sugar, freshly ground cardamom, cinnamon, Swedish pearl sugar, yeast": {
+"sv": "Vetemjöl, smör, mjölk, ägg, rörsocker, nymald kardemumma, kanel, svenskt pärlsocker, jäst",
+"no": "Hvetemel, smør, melk, egg, rørsukker, nykvernet kardemomme, kanel, svensk perlesukker, gjær",
+"da": "Hvedemel, smør, mælk, æg, rørsukker, friskkværnet kardemomme, kanel, svensk perlesukker, gær"
+},
+"Keeps": {
+"sv": "Hållbarhet",
+"no": "Holdbarhet",
+"da": "Holdbarhed"
+},
+"Baked fresh for each drop. Best on the day it arrives; keeps 2–3 days in an airtight container.": {
+"sv": "Nybakat till varje släpp. Godast samma dag; håller 2–3 dagar i lufttät burk.",
+"no": "Nybakt til hvert slipp. Best samme dag; holder seg 2–3 dager i lufttett boks.",
+"da": "Friskbagt til hvert drop. Bedst samme dag; holder 2–3 dage i lufttæt beholder."
+},
+"Allergens": {
+"sv": "Allergener",
+"no": "Allergener",
+"da": "Allergener"
+},
+"Gluten, dairy, egg": {
+"sv": "Gluten, mjölk, ägg",
+"no": "Gluten, melk, egg",
+"da": "Gluten, mælk, æg"
+},
+"The Signature Six": {
+"sv": "The Signature Six",
+"no": "The Signature Six",
+"da": "The Signature Six"
+},
+"The Signature Six gift box, opened, with six pearl-sugar kanelbullar beside its navy lid tied in gold ribbon": {
+"sv": "Presentasken The Signature Six, öppen, med sex kanelbullar med pärlsocker bredvid det marinblå locket med guldband",
+"no": "Gaveesken The Signature Six, åpen, med seks kanelboller med perlesukker ved siden av det marineblå lokket med gullbånd",
+"da": "Gaveæsken The Signature Six, åben, med seks kanelboller med perlesukker ved siden af det marineblå låg med guldbånd"
+},
+"The Signature Six in its navy gift box with gold ribbon": {
+"sv": "The Signature Six i sin marinblå presentask med guldband",
+"no": "The Signature Six i sin marineblå gaveeske med gullbånd",
+"da": "The Signature Six i sin marineblå gaveæske med guldbånd"
+},
+"Six kanelbullar in cornflower-blue liners, in a kraft box": {
+"sv": "Sex kanelbullar i blåklintsblå formar, i en kraftpappersask",
+"no": "Seks kanelboller i kornblomstblå former, i en kraftpappeske",
+"da": "Seks kanelboller i kornblomstblå forme, i en kraftpapæske"
+},
+"Close-up of pearl sugar on a hand-tied knot": {
+"sv": "Närbild av pärlsocker på en handknuten knut",
+"no": "Nærbilde av perlesukker på en håndknyttet knute",
+"da": "Nærbillede af perlesukker på en håndbunden knude"
+},
+"Gift box ribbon and tag": {
+"sv": "Presentaskens band och etikett",
+"no": "Gaveeskens bånd og lapp",
+"da": "Gaveæskens bånd og mærkat"
+},
+"Choose your box": {
+"sv": "Välj din ask",
+"no": "Velg din eske",
+"da": "Vælg din æske"
+},
+"Choose your weekend drop": {
+"sv": "Välj ditt helgsläpp",
+"no": "Velg ditt helgeslipp",
+"da": "Vælg dit weekend-drop"
+},
+"Limited stock each weekend": {
+"sv": "Begränsat antal varje helg",
+"no": "Begrenset antall hver helg",
+"da": "Begrænset antal hver weekend"
+},
+"Few left": {
+"sv": "Få kvar",
+"no": "Få igjen",
+"da": "Få tilbage"
+},
+"Sold out": {
+"sv": "Slutsåld",
+"no": "Utsolgt",
+"da": "Udsolgt"
+},
+"Paused": {
+"sv": "Pausad",
+"no": "Satt på pause",
+"da": "Sat på pause"
+},
+"Open": {
+"sv": "Öppen",
+"no": "Åpen",
+"da": "Åben"
+},
+"Quantity": {
+"sv": "Antal",
+"no": "Antall",
+"da": "Antal"
+},
+"Fewer": {
+"sv": "Färre",
+"no": "Færre",
+"da": "Færre"
+},
+"More": {
+"sv": "Fler",
+"no": "Flere",
+"da": "Flere"
+},
+"Up to 4 gift boxes per order": {
+"sv": "Upp till 4 presentaskar per beställning",
+"no": "Opptil 4 gaveesker per bestilling",
+"da": "Op til 4 gaveæsker pr. bestilling"
+},
+"How would you like it?": {
+"sv": "Hur vill du få den?",
+"no": "Hvordan vil du ha den?",
+"da": "Hvordan vil du have den?"
+},
+"Self-collection": {
+"sv": "Hämta själv",
+"no": "Hent selv",
+"da": "Afhent selv"
+},
+"Free": {
+"sv": "Gratis",
+"no": "Gratis",
+"da": "Gratis"
+},
+"RM 12 flat": {
+"sv": "RM 12 fast pris",
+"no": "RM 12 fast pris",
+"da": "RM 12 fast pris"
+},
+"Collection time": {
+"sv": "Hämtningstid",
+"no": "Hentetid",
+"da": "Afhentningstid"
+},
+"Pickup point in Kuala Lumpur — exact address sent on confirmation. Saturday & Sunday of your drop weekend,": {
+"sv": "Upphämtning i Kuala Lumpur – exakt adress skickas vid bekräftelse. Lördag & söndag under din släpphelg,",
+"no": "Hentested i Kuala Lumpur – nøyaktig adresse sendes ved bekreftelse. Lørdag & søndag i slipphelgen din,",
+"da": "Afhentning i Kuala Lumpur – præcis adresse sendes ved bekræftelse. Lørdag & søndag i din drop-weekend,"
+},
+"Klang Valley delivery · ground-floor lobby handover": {
+"sv": "Leverans i Klang Valley · överlämning i entrén på bottenvåningen",
+"no": "Levering i Klang Valley · overlevering i lobbyen i første etasje",
+"da": "Levering i Klang Valley · overdragelse i lobbyen i stueetagen"
+},
+"Orders lock 72 hours before your drop weekend. You’ll add a gift message at checkout.": {
+"sv": "Beställningar låses 72 timmar före din släpphelg. Du lägger till en hälsning i kassan.",
+"no": "Bestillinger låses 72 timer før slipphelgen din. Du legger til en hilsen i kassen.",
+"da": "Bestillinger låses 72 timer før din drop-weekend. Du tilføjer en hilsen ved betaling."
+},
+"Each drop closes 72 hours before its weekend, or as soon as it sells out.": {
+"sv": "Varje släpp stänger 72 timmar före helgen, eller så fort det är slutsålt.",
+"no": "Hvert slipp stenger 72 timer før helgen, eller så snart det er utsolgt.",
+"da": "Hvert drop lukker 72 timer før weekenden, eller så snart det er udsolgt."
+},
+"Pre-orders are paused": {
+"sv": "Förbeställningar är pausade",
+"no": "Forhåndsbestillinger er satt på pause",
+"da": "Forudbestillinger er sat på pause"
+},
+"This season’s drops are sold out": {
+"sv": "Säsongens släpp är slutsålda",
+"no": "Sesongens slipp er utsolgt",
+"da": "Sæsonens drops er udsolgt"
+},
+"Follow us on Instagram or message us on WhatsApp to hear first when the next drop opens.": {
+"sv": "Följ oss på Instagram eller skriv på WhatsApp så får du veta först när nästa släpp öppnar.",
+"no": "Følg oss på Instagram eller send oss en melding på WhatsApp for å høre først når neste slipp åpner.",
+"da": "Følg os på Instagram eller skriv til os på WhatsApp, så hører du først, når næste drop åbner."
+},
+"Get drop alerts": {
+"sv": "Få släppaviseringar",
+"no": "Få varsler om slipp",
+"da": "Få besked om drops"
+},
+"Drop announcements first on Instagram": {
+"sv": "Släpp annonseras först på Instagram",
+"no": "Slipp annonseres først på Instagram",
+"da": "Drops annonceres først på Instagram"
+},
+"Baked fresh,": {
+"sv": "Nybakat,",
+"no": "Nybakt,",
+"da": "Friskbagt,"
+},
+"made to be given.": {
+"sv": "gjort för att ges bort.",
+"no": "laget for å gis bort.",
+"da": "lavet til at blive givet."
+},
+"Every box is baked the morning of its drop weekend and packed to be opened like a bunch of flowers — for a birthday, a thank-you, or simply because.": {
+"sv": "Varje ask bakas på morgonen under släpphelgen och packas för att öppnas som en bukett – till en födelsedag, ett tack eller bara för att.",
+"no": "Hver eske bakes om morgenen i slipphelgen og pakkes for å åpnes som en bukett – til en bursdag, en takk eller bare fordi.",
+"da": "Hver æske bages om morgenen i drop-weekenden og pakkes til at blive åbnet som en buket – til en fødselsdag, et tak eller bare fordi."
+},
+"Baked the same morning": {
+"sv": "Bakat samma morgon",
+"no": "Bakt samme morgen",
+"da": "Bagt samme morgen"
+},
+"Proofed overnight and baked fresh on the day your drop goes out. Nothing sits on a shelf.": {
+"sv": "Jäst över natten och nybakat samma dag som ditt släpp skickas. Inget står på en hylla.",
+"no": "Hevet over natten og nybakt samme dag som slippet ditt sendes. Ingenting står på en hylle.",
+"da": "Hævet natten over og friskbagt den dag, dit drop sendes. Intet står på en hylde."
+},
+"Opens like a bouquet": {
+"sv": "Öppnas som en bukett",
+"no": "Åpnes som en bukett",
+"da": "Åbner som en buket"
+},
+"Six knots nestled in petal-blue liners, arranged to be revealed the moment the lid lifts.": {
+"sv": "Sex knutar i blå formar, arrangerade för att synas i samma stund som locket lyfts.",
+"no": "Seks knuter i blå former, arrangert for å vises i det øyeblikket lokket løftes.",
+"da": "Seks knuder i blå forme, arrangeret så de ses i samme øjeblik, låget løftes."
+},
+"Tied with your note": {
+"sv": "Med din hälsning",
+"no": "Med din hilsen",
+"da": "Med din hilsen"
+},
+"Gold ribbon and a card hand-written with your message. Send it straight to their lobby.": {
+"sv": "Guldband och ett kort handskrivet med din hälsning. Skicka direkt till mottagarens entré.",
+"no": "Gullbånd og et kort håndskrevet med hilsenen din. Send det rett til mottakerens lobby.",
+"da": "Guldbånd og et kort håndskrevet med din hilsen. Send det direkte til modtagerens lobby."
+},
+"Made to be given: six hand-knotted kanelbullar, nestled in petal-blue liners, in a box that opens like a bouquet.": {
+"sv": "Gjord för att ges bort: sex handknutna kanelbullar i blå formar, i en ask som öppnas som en bukett.",
+"no": "Laget for å gis bort: seks håndknyttede kanelboller i blå former, i en eske som åpnes som en bukett.",
+"da": "Lavet til at blive givet: seks håndknyttede kanelboller i blå forme, i en æske, der åbner som en buket."
+},
+"Good to": {
+"sv": "Bra att",
+"no": "Greit å",
+"da": "Godt at"
+},
+"know.": {
+"sv": "veta.",
+"no": "vite.",
+"da": "vide."
+},
+"Can I send a box as a gift?": {
+"sv": "Kan jag skicka en ask som present?",
+"no": "Kan jeg sende en eske som gave?",
+"da": "Kan jeg sende en æske som gave?"
+},
+"That’s what it’s made for. Add the recipient’s name and a short message at checkout and we’ll hand-write it on the card tied to the ribbon. Choose delivery to send it straight to their lobby — no prices inside the box.": {
+"sv": "Det är precis vad den är gjord för. Lägg till mottagarens namn och en kort hälsning i kassan så handskriver vi den på kortet vid bandet. Välj leverans för att skicka den direkt till deras entré – inga priser i asken.",
+"no": "Det er akkurat det den er laget for. Legg til mottakerens navn og en kort hilsen i kassen, så håndskriver vi den på kortet ved båndet. Velg levering for å sende den rett til lobbyen deres – ingen priser i esken.",
+"da": "Det er netop det, den er lavet til. Tilføj modtagerens navn og en kort hilsen ved betaling, så håndskriver vi den på kortet ved båndet. Vælg levering for at sende den direkte til deres lobby – ingen priser i æsken."
+},
+"How do the weekend drops work?": {
+"sv": "Hur fungerar helgsläppen?",
+"no": "Hvordan fungerer helgeslippene?",
+"da": "Hvordan fungerer weekend-drops?"
+},
+"We bake in limited weekend drops. Each drop closes 72 hours before its weekend, or as soon as it sells out. When that happens, new orders move automatically to the next available weekend — you’ll always see which drop you’re ordering for before you pay.": {
+"sv": "Vi bakar i begränsade helgsläpp. Varje släpp stänger 72 timmar före helgen eller så fort det är slutsålt. Då flyttas nya beställningar automatiskt till nästa lediga helg – du ser alltid vilket släpp du beställer till innan du betalar.",
+"no": "Vi baker i begrensede helgeslipp. Hvert slipp stenger 72 timer før helgen eller så snart det er utsolgt. Da flyttes nye bestillinger automatisk til neste ledige helg – du ser alltid hvilket slipp du bestiller til før du betaler.",
+"da": "Vi bager i begrænsede weekend-drops. Hvert drop lukker 72 timer før weekenden eller så snart, det er udsolgt. Så flyttes nye bestillinger automatisk til næste ledige weekend – du ser altid, hvilket drop du bestiller til, før du betaler."
+},
+"Ingredients & halal status": {
+"sv": "Ingredienser & halalstatus",
+"no": "Ingredienser & halalstatus",
+"da": "Ingredienser & halalstatus"
+},
+"Wheat flour, butter, milk, egg, cane sugar, cardamom, cinnamon, Swedish pearl sugar and yeast. Contains gluten, dairy and egg. Our recipe contains no pork, lard or alcohol. Halal certification status will be confirmed before launch.": {
+"sv": "Vetemjöl, smör, mjölk, ägg, rörsocker, kardemumma, kanel, svenskt pärlsocker och jäst. Innehåller gluten, mjölk och ägg. Receptet innehåller inget fläsk, ister eller alkohol. Halalcertifiering bekräftas före lansering.",
+"no": "Hvetemel, smør, melk, egg, rørsukker, kardemomme, kanel, svensk perlesukker og gjær. Inneholder gluten, melk og egg. Oppskriften inneholder ikke svin, smult eller alkohol. Halalsertifisering bekreftes før lansering.",
+"da": "Hvedemel, smør, mælk, æg, rørsukker, kardemomme, kanel, svensk perlesukker og gær. Indeholder gluten, mælk og æg. Opskriften indeholder ikke svinekød, svinefedt eller alkohol. Halalcertificering bekræftes før lancering."
+},
+"How fresh are they?": {
+"sv": "Hur färska är de?",
+"no": "Hvor ferske er de?",
+"da": "Hvor friske er de?"
+},
+"Every box is baked the morning of its drop weekend. They’re at their best on the day they arrive, and keep for two to three days in an airtight container at room temperature, away from direct sun.": {
+"sv": "Varje ask bakas på morgonen under släpphelgen. De är godast samma dag de kommer och håller två till tre dagar i lufttät burk i rumstemperatur, skyddade från direkt solljus.",
+"no": "Hver eske bakes om morgenen i slipphelgen. De er best samme dag de kommer, og holder seg to til tre dager i lufttett boks i romtemperatur, unna direkte sol.",
+"da": "Hver æske bages om morgenen i drop-weekenden. De er bedst samme dag, de ankommer, og holder to til tre dage i lufttæt beholder ved stuetemperatur, væk fra direkte sol."
+},
+"Where do you deliver in Klang Valley?": {
+"sv": "Var levererar ni i Klang Valley?",
+"no": "Hvor leverer dere i Klang Valley?",
+"da": "Hvor leverer I i Klang Valley?"
+},
+"Delivery is RM 12 flat on the Saturday or Sunday of your drop weekend. Our driver meets the recipient at the ground-floor lobby, guardhouse or parcel room — not at the unit door. Areas: Kuala Lumpur, Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Cheras, Ampang, Mont Kiara, Damansara (zones to be confirmed).": {
+"sv": "Leverans kostar RM 12 fast pris på lördagen eller söndagen under släpphelgen. Vår chaufför möter mottagaren i entrén på bottenvåningen, vid vaktstugan eller i paketrummet – inte vid lägenhetsdörren. Områden: Kuala Lumpur, Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Cheras, Ampang, Mont Kiara, Damansara (zoner bekräftas).",
+"no": "Levering koster RM 12 fast pris lørdag eller søndag i slipphelgen. Sjåføren vår møter mottakeren i lobbyen i første etasje, ved vaktbua eller i pakkerommet – ikke ved leilighetsdøren. Områder: Kuala Lumpur, Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Cheras, Ampang, Mont Kiara, Damansara (soner bekreftes).",
+"da": "Levering koster RM 12 fast pris lørdag eller søndag i drop-weekenden. Vores chauffør møder modtageren i lobbyen i stueetagen, ved vagtstuen eller i pakkerummet – ikke ved lejlighedsdøren. Områder: Kuala Lumpur, Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Cheras, Ampang, Mont Kiara, Damansara (zoner bekræftes)."
+},
+"Can I cancel or change my order?": {
+"sv": "Kan jag avboka eller ändra min beställning?",
+"no": "Kan jeg avbestille eller endre bestillingen?",
+"da": "Kan jeg annullere eller ændre min bestilling?"
+},
+"You can change your drop, day or slot by WhatsApp until 72 hours before your drop weekend. After that cutoff we start proofing dough for your box, so we can’t accept cancellations or offer refunds.": {
+"sv": "Du kan ändra släpp, dag eller tid via WhatsApp fram till 72 timmar före släpphelgen. Därefter börjar vi jäsa degen till din ask, så vi kan inte ta emot avbokningar eller ge återbetalning.",
+"no": "Du kan endre slipp, dag eller tidspunkt på WhatsApp frem til 72 timer før slipphelgen. Etter det begynner vi å heve deigen til esken din, så vi kan ikke ta imot avbestillinger eller refundere.",
+"da": "Du kan ændre drop, dag eller tidspunkt via WhatsApp indtil 72 timer før din drop-weekend. Derefter begynder vi at hæve dejen til din æske, så vi kan ikke modtage annulleringer eller refundere."
+},
+"Hej! Gifting for someone,": {
+"sv": "Hej! Ska du ge bort en present,",
+"no": "Hei! Skal du gi bort en gave,",
+"da": "Hej! Skal du give en gave,"
+},
+"or a bigger order?": {
+"sv": "eller göra en större beställning?",
+"no": "eller gjøre en større bestilling?",
+"da": "eller lave en større bestilling?"
+},
+"Sofie and the team reply within a day, Monday to Friday. Corporate and festive gifting enquiries welcome.": {
+"sv": "Sofie och teamet svarar inom en dag, måndag till fredag. Förfrågningar om företags- och högtidsgåvor välkomnas.",
+"no": "Sofie og teamet svarer innen en dag, mandag til fredag. Henvendelser om firma- og høytidsgaver er velkomne.",
+"da": "Sofie og teamet svarer inden for en dag, mandag til fredag. Henvendelser om firma- og højtidsgaver er velkomne."
+},
+"Fika, from Sweden to the East — made to be given.": {
+"sv": "Fika, från Sverige till Östern – gjort för att ges bort.",
+"no": "Fika, fra Sverige til Østen – laget for å gis bort.",
+"da": "Fika, fra Sverige til Østen – lavet til at blive givet."
+},
+"Terms of Sale": {
+"sv": "Köpvillkor",
+"no": "Salgsvilkår",
+"da": "Salgsbetingelser"
+},
+"Privacy Policy": {
+"sv": "Integritetspolicy",
+"no": "Personvernerklæring",
+"da": "Privatlivspolitik"
+},
+"Baked fresh in small batches · Limited stock every weekend drop": {
+"sv": "Nybakat i små satser · Begränsat antal varje helgsläpp",
+"no": "Nybakt i små porsjoner · Begrenset antall hvert helgeslipp",
+"da": "Friskbagt i små portioner · Begrænset antal hvert weekend-drop"
+},
+"Weekend drops · Limited stock": {
+"sv": "Helgsläpp · Begränsat antal",
+"no": "Helgeslipp · Begrenset antall",
+"da": "Weekend-drops · Begrænset antal"
+},
+"Swedish Bakehouse · Klang Valley": {
+"sv": "Svenskt bageri · Klang Valley",
+"no": "Svensk bakeri · Klang Valley",
+"da": "Svensk bageri · Klang Valley"
+},
+"© 2027 TASTE Östra · Klang Valley, Malaysia": {
+"sv": "© 2027 TASTE Östra · Klang Valley, Malaysia",
+"no": "© 2027 TASTE Östra · Klang Valley, Malaysia",
+"da": "© 2027 TASTE Östra · Klang Valley, Malaysia"
+},
+"Your bag": {
+"sv": "Din kasse",
+"no": "Handlekurven din",
+"da": "Din kurv"
+},
+"Your": {
+"sv": "Din",
+"no": "Din",
+"da": "Din"
+},
+"bag": {
+"sv": "kasse",
+"no": "handlekurv",
+"da": "kurv"
+},
+"Close": {
+"sv": "Stäng",
+"no": "Lukk",
+"da": "Luk"
+},
+"Your bag is empty.": {
+"sv": "Din kasse är tom.",
+"no": "Handlekurven din er tom.",
+"da": "Din kurv er tom."
+},
+"6 kanelbullar · gift box · hand-written card": {
+"sv": "6 kanelbullar · presentask · handskrivet kort",
+"no": "6 kanelboller · gaveeske · håndskrevet kort",
+"da": "6 kanelboller · gaveæske · håndskrevet kort"
+},
+"Self-collection · Kuala Lumpur": {
+"sv": "Hämta själv · Kuala Lumpur",
+"no": "Hent selv · Kuala Lumpur",
+"da": "Afhent selv · Kuala Lumpur"
+},
+"Pickup address sent by WhatsApp on confirmation.": {
+"sv": "Upphämtningsadress skickas via WhatsApp vid bekräftelse.",
+"no": "Henteadresse sendes på WhatsApp ved bekreftelse.",
+"da": "Afhentningsadresse sendes via WhatsApp ved bekræftelse."
+},
+"just closed.": {
+"sv": "har just stängt.",
+"no": "har akkurat stengt.",
+"da": "er lige lukket."
+},
+"Your order has moved to the next available drop:": {
+"sv": "Din beställning har flyttats till nästa lediga släpp:",
+"no": "Bestillingen din er flyttet til neste ledige slipp:",
+"da": "Din bestilling er flyttet til næste ledige drop:"
+},
+"Subtotal": {
+"sv": "Delsumma",
+"no": "Delsum",
+"da": "Subtotal"
+},
+"Subtotal ·": {
+"sv": "Delsumma ·",
+"no": "Delsum ·",
+"da": "Subtotal ·"
+},
+"Total": {
+"sv": "Totalt",
+"no": "Totalt",
+"da": "I alt"
+},
+"Checkout securely": {
+"sv": "Gå säkert till kassan",
+"no": "Gå trygt til kassen",
+"da": "Gå sikkert til betaling"
+},
+"Checkout": {
+"sv": "Kassa",
+"no": "Kasse",
+"da": "Betaling"
+},
+"Credit/Debit card · FPX online banking · Touch ’n Go eWallet": {
+"sv": "Kredit-/betalkort · FPX internetbank · Touch ’n Go eWallet",
+"no": "Kreditt-/debetkort · FPX nettbank · Touch ’n Go eWallet",
+"da": "Kredit-/betalingskort · FPX netbank · Touch ’n Go eWallet"
+},
+"Secure checkout": {
+"sv": "Säker kassa",
+"no": "Sikker kasse",
+"da": "Sikker betaling"
+},
+"← Back to bag": {
+"sv": "← Tillbaka till kassen",
+"no": "← Tilbake til handlekurven",
+"da": "← Tilbage til kurven"
+},
+"← Bag": {
+"sv": "← Kasse",
+"no": "← Kurv",
+"da": "← Kurv"
+},
+"Four short steps. Your box is reserved for": {
+"sv": "Fyra korta steg. Din ask är reserverad för",
+"no": "Fire korte steg. Esken din er reservert for",
+"da": "Fire korte trin. Din æske er reserveret til"
+},
+"while you check out.": {
+"sv": "medan du betalar.",
+"no": "mens du betaler.",
+"da": "mens du betaler."
+},
+"Your details": {
+"sv": "Dina uppgifter",
+"no": "Dine opplysninger",
+"da": "Dine oplysninger"
+},
+"Full name": {
+"sv": "Fullständigt namn",
+"no": "Fullt navn",
+"da": "Fulde navn"
+},
+"Mobile (WhatsApp)": {
+"sv": "Mobil (WhatsApp)",
+"no": "Mobil (WhatsApp)",
+"da": "Mobil (WhatsApp)"
+},
+"Email for your receipt": {
+"sv": "E-post för kvitto",
+"no": "E-post for kvittering",
+"da": "E-mail til kvittering"
+},
+"Gift message": {
+"sv": "Hälsning",
+"no": "Hilsen",
+"da": "Hilsen"
+},
+"This box is a gift": {
+"sv": "Asken är en present",
+"no": "Esken er en gave",
+"da": "Æsken er en gave"
+},
+"Send it as a gift": {
+"sv": "Skicka som present",
+"no": "Send som gave",
+"da": "Send som gave"
+},
+"To": {
+"sv": "Till",
+"no": "Til",
+"da": "Til"
+},
+"From": {
+"sv": "Från",
+"no": "Fra",
+"da": "Fra"
+},
+"Message for the card": {
+"sv": "Hälsning till kortet",
+"no": "Hilsen til kortet",
+"da": "Hilsen til kortet"
+},
+"Hand-written on the card tied to the ribbon · up to 150 characters · prices never appear in the box.": {
+"sv": "Handskrivs på kortet vid bandet · upp till 150 tecken · priser syns aldrig i asken.",
+"no": "Håndskrives på kortet ved båndet · opptil 150 tegn · priser vises aldri i esken.",
+"da": "Håndskrives på kortet ved båndet · op til 150 tegn · priser vises aldrig i æsken."
+},
+"Happy birthday! Save one for fika on Sunday.": {
+"sv": "Grattis på födelsedagen! Spara en till fikat på söndag.",
+"no": "Gratulerer med dagen! Spar én til fika på søndag.",
+"da": "Tillykke med fødselsdagen! Gem én til fika på søndag."
+},
+"Change": {
+"sv": "Ändra",
+"no": "Endre",
+"da": "Ændr"
+},
+"Self-collection is from our Kuala Lumpur pickup point during your chosen slot. Klang Valley delivery is a flat fee and is handed over at the ground-floor lobby, guardhouse or parcel room only — not at the unit door.": {
+"sv": "Upphämtning sker vid vår plats i Kuala Lumpur under vald tid. Leverans i Klang Valley har ett fast pris och lämnas endast i entrén på bottenvåningen, vid vaktstugan eller i paketrummet – inte vid lägenhetsdörren.",
+"no": "Henting skjer på vårt hentested i Kuala Lumpur i valgt tidsrom. Levering i Klang Valley har fast pris og overleveres kun i lobbyen i første etasje, ved vaktbua eller i pakkerommet – ikke ved leilighetsdøren.",
+"da": "Afhentning sker på vores afhentningssted i Kuala Lumpur i det valgte tidsrum. Levering i Klang Valley har fast pris og overdrages kun i lobbyen i stueetagen, ved vagtstuen eller i pakkerummet – ikke ved lejlighedsdøren."
+},
+"Pickup point in Kuala Lumpur. We’ll send the exact address and a map pin by WhatsApp once your order is confirmed.": {
+"sv": "Upphämtning i Kuala Lumpur. Vi skickar exakt adress och en kartnål via WhatsApp när beställningen är bekräftad.",
+"no": "Hentested i Kuala Lumpur. Vi sender nøyaktig adresse og en kartnål på WhatsApp når bestillingen er bekreftet.",
+"da": "Afhentningssted i Kuala Lumpur. Vi sender præcis adresse og en kortnål via WhatsApp, når bestillingen er bekræftet."
+},
+"Kuala Lumpur pickup · Sat & Sun of your drop, 10 am–4 pm": {
+"sv": "Upphämtning i Kuala Lumpur · lör & sön under ditt släpp, 10–16",
+"no": "Henting i Kuala Lumpur · lør & søn i slippet ditt, 10–16",
+"da": "Afhentning i Kuala Lumpur · lør & søn i dit drop, 10–16"
+},
+"Payment": {
+"sv": "Betalning",
+"no": "Betaling",
+"da": "Betaling"
+},
+"Pay with": {
+"sv": "Betala med",
+"no": "Betal med",
+"da": "Betal med"
+},
+"Credit / Debit card": {
+"sv": "Kredit-/betalkort",
+"no": "Kreditt-/debetkort",
+"da": "Kredit-/betalingskort"
+},
+"Visa · Mastercard · secured with 3-D Secure": {
+"sv": "Visa · Mastercard · skyddat med 3-D Secure",
+"no": "Visa · Mastercard · sikret med 3-D Secure",
+"da": "Visa · Mastercard · sikret med 3-D Secure"
+},
+"FPX online banking": {
+"sv": "FPX internetbank",
+"no": "FPX nettbank",
+"da": "FPX netbank"
+},
+"Maybank2u, CIMB Clicks, Public Bank, RHB and more": {
+"sv": "Maybank2u, CIMB Clicks, Public Bank, RHB med flera",
+"no": "Maybank2u, CIMB Clicks, Public Bank, RHB med flere",
+"da": "Maybank2u, CIMB Clicks, Public Bank, RHB m.fl."
+},
+"Approve in the TNG eWallet app or scan the QR": {
+"sv": "Godkänn i TNG eWallet-appen eller skanna QR-koden",
+"no": "Godkjenn i TNG eWallet-appen eller skann QR-koden",
+"da": "Godkend i TNG eWallet-appen eller scan QR-koden"
+},
+"You’ll enter your card details on our payment partner’s secure page. We never see or store your card number.": {
+"sv": "Du anger kortuppgifterna på vår betalpartners säkra sida. Vi ser eller sparar aldrig ditt kortnummer.",
+"no": "Du oppgir kortopplysningene på betalingspartnerens sikre side. Vi ser eller lagrer aldri kortnummeret ditt.",
+"da": "Du indtaster kortoplysningerne på vores betalingspartners sikre side. Vi ser eller gemmer aldrig dit kortnummer."
+},
+"You’ll be taken to your bank’s FPX page to approve the payment, then brought straight back here.": {
+"sv": "Du skickas till bankens FPX-sida för att godkänna betalningen och kommer sedan direkt tillbaka hit.",
+"no": "Du sendes til bankens FPX-side for å godkjenne betalingen, og kommer så rett tilbake hit.",
+"da": "Du sendes til din banks FPX-side for at godkende betalingen og kommer derefter direkte tilbage hertil."
+},
+"You’ll approve the payment in your Touch ’n Go eWallet app, or scan a QR code on desktop.": {
+"sv": "Du godkänner betalningen i Touch ’n Go eWallet-appen eller skannar en QR-kod på datorn.",
+"no": "Du godkjenner betalingen i Touch ’n Go eWallet-appen, eller skanner en QR-kode på datamaskinen.",
+"da": "Du godkender betalingen i Touch ’n Go eWallet-appen eller scanner en QR-kode på computeren."
+},
+"I agree to the": {
+"sv": "Jag godkänner",
+"no": "Jeg godtar",
+"da": "Jeg accepterer"
+},
+"and": {
+"sv": "och",
+"no": "og",
+"da": "og"
+},
+", and understand orders lock 72 hours before my drop weekend.": {
+"sv": " och förstår att beställningar låses 72 timmar före min släpphelg.",
+"no": " og forstår at bestillinger låses 72 timer før slipphelgen min.",
+"da": " og forstår, at bestillinger låses 72 timer før min drop-weekend."
+},
+"Design preview — no payment is taken on this page.": {
+"sv": "Designförhandsvisning – ingen betalning tas på den här sidan.",
+"no": "Designforhåndsvisning – ingen betaling tas på denne siden.",
+"da": "Designeksempel – der trækkes ingen betaling på denne side."
+},
+"Order summary": {
+"sv": "Ordersammanfattning",
+"no": "Ordresammendrag",
+"da": "Ordreoversigt"
+},
+"Included": {
+"sv": "Ingår",
+"no": "Inkludert",
+"da": "Inkluderet"
+},
+"Gift card & ribbon": {
+"sv": "Presentkort & band",
+"no": "Gavekort & bånd",
+"da": "Gavekort & bånd"
+},
+"Tack så mycket!": {
+"sv": "Tack så mycket!",
+"no": "Tusen takk!",
+"da": "Tusind tak!"
+},
+"Order TO-0142 · confirmed": {
+"sv": "Order TO-0142 · bekräftad",
+"no": "Ordre TO-0142 · bekreftet",
+"da": "Ordre TO-0142 · bekræftet"
+},
+"gift box(es) are booked for": {
+"sv": "presentask(ar) är bokade för",
+"no": "gaveeske(r) er booket for",
+"da": "gaveæske(r) er booket til"
+},
+". We’ve sent the details to your WhatsApp and email.": {
+"sv": ". Vi har skickat detaljerna till din WhatsApp och e-post.",
+"no": ". Vi har sendt detaljene til WhatsApp og e-posten din.",
+"da": ". Vi har sendt detaljerne til din WhatsApp og e-mail."
+},
+"Design preview — no payment was taken.": {
+"sv": "Designförhandsvisning – ingen betalning har tagits.",
+"no": "Designforhåndsvisning – ingen betaling er tatt.",
+"da": "Designeksempel – der er ikke trukket nogen betaling."
+},
+"Back to TASTE Östra": {
+"sv": "Tillbaka till TASTE Östra",
+"no": "Tilbake til TASTE Östra",
+"da": "Tilbage til TASTE Östra"
+},
+"Placeholder text.": {
+"sv": "Platshållartext.",
+"no": "Plassholdertekst.",
+"da": "Pladsholdertekst."
+},
+"Final wording to be supplied by TASTE Östra and reviewed against Malaysian consumer law and the PDPA 2010 before launch.": {
+"sv": "Slutlig text tillhandahålls av TASTE Östra och granskas mot malaysisk konsumentlag och PDPA 2010 före lansering.",
+"no": "Endelig tekst leveres av TASTE Östra og gjennomgås mot malaysisk forbrukerlov og PDPA 2010 før lansering.",
+"da": "Endelig tekst leveres af TASTE Östra og gennemgås i forhold til malaysisk forbrugerlov og PDPA 2010 før lancering."
+},
+"Last updated: to be confirmed": {
+"sv": "Senast uppdaterad: bekräftas",
+"no": "Sist oppdatert: bekreftes",
+"da": "Senest opdateret: bekræftes"
+},
+"1. Pre-orders and weekend drops": {
+"sv": "1. Förbeställningar och helgsläpp",
+"no": "1. Forhåndsbestillinger og helgeslipp",
+"da": "1. Forudbestillinger og weekend-drops"
+},
+"TASTE Östra sells in limited weekend drops. Each drop closes 72 hours before its weekend or when it sells out, whichever comes first. New orders then move to the next available drop, shown clearly before you pay.": {
+"sv": "TASTE Östra säljer i begränsade helgsläpp. Varje släpp stänger 72 timmar före helgen eller när det är slutsålt, beroende på vad som inträffar först. Nya beställningar flyttas då till nästa lediga släpp, vilket tydligt visas innan du betalar.",
+"no": "TASTE Östra selger i begrensede helgeslipp. Hvert slipp stenger 72 timer før helgen eller når det er utsolgt, avhengig av hva som skjer først. Nye bestillinger flyttes da til neste ledige slipp, tydelig vist før du betaler.",
+"da": "TASTE Östra sælger i begrænsede weekend-drops. Hvert drop lukker 72 timer før weekenden, eller når det er udsolgt, alt efter hvad der sker først. Nye bestillinger flyttes så til næste ledige drop, tydeligt vist før du betaler."
+},
+"2. Prices and payment": {
+"sv": "2. Priser och betalning",
+"no": "2. Priser og betaling",
+"da": "2. Priser og betaling"
+},
+"Prices are in Ringgit Malaysia and include packaging and a hand-written gift card. Payment is taken in full at checkout by credit/debit card, FPX online banking or Touch ’n Go eWallet through our payment partner.": {
+"sv": "Priserna anges i malaysiska ringgit och inkluderar förpackning och ett handskrivet presentkort. Hela beloppet betalas i kassan med kredit-/betalkort, FPX internetbank eller Touch ’n Go eWallet via vår betalpartner.",
+"no": "Prisene er i malaysiske ringgit og inkluderer emballasje og et håndskrevet gavekort. Hele beløpet betales i kassen med kreditt-/debetkort, FPX nettbank eller Touch ’n Go eWallet via betalingspartneren vår.",
+"da": "Priserne er i malaysiske ringgit og omfatter emballage og et håndskrevet gavekort. Hele beløbet betales ved checkout med kredit-/betalingskort, FPX netbank eller Touch ’n Go eWallet via vores betalingspartner."
+},
+"3. Collection and delivery": {
+"sv": "3. Upphämtning och leverans",
+"no": "3. Henting og levering",
+"da": "3. Afhentning og levering"
+},
+"4. Changes and cancellations": {
+"sv": "4. Ändringar och avbokningar",
+"no": "4. Endringer og avbestillinger",
+"da": "4. Ændringer og annulleringer"
+},
+"You may change your drop, date or slot by WhatsApp until 72 hours before your drop weekend. After that cutoff we begin preparing your order and cannot offer cancellations or refunds.": {
+"sv": "Du kan ändra släpp, datum eller tid via WhatsApp fram till 72 timmar före din släpphelg. Därefter börjar vi förbereda din beställning och kan inte erbjuda avbokning eller återbetalning.",
+"no": "Du kan endre slipp, dato eller tidspunkt på WhatsApp frem til 72 timer før slipphelgen din. Etter det begynner vi å forberede bestillingen, og kan ikke tilby avbestilling eller refusjon.",
+"da": "Du kan ændre drop, dato eller tidspunkt via WhatsApp indtil 72 timer før din drop-weekend. Derefter begynder vi at forberede din bestilling og kan ikke tilbyde annullering eller refusion."
+},
+"5. Allergens and freshness": {
+"sv": "5. Allergener och färskhet",
+"no": "5. Allergener og ferskhet",
+"da": "5. Allergener og friskhed"
+},
+"Our kanelbullar contain gluten, dairy and egg. Full allergen information is listed on each product. They are baked fresh for each drop and best enjoyed on the day they arrive.": {
+"sv": "Våra kanelbullar innehåller gluten, mjölk och ägg. Fullständig allergeninformation finns på varje produkt. De bakas färska till varje släpp och är godast samma dag de kommer.",
+"no": "Kanelbollene våre inneholder gluten, melk og egg. Full allergeninformasjon står på hvert produkt. De bakes ferske til hvert slipp og er best samme dag de kommer.",
+"da": "Vores kanelboller indeholder gluten, mælk og æg. Fuld allergeninformation står på hvert produkt. De bages friske til hvert drop og er bedst samme dag, de ankommer."
+},
+"6. Contact": {
+"sv": "6. Kontakt",
+"no": "6. Kontakt",
+"da": "6. Kontakt"
+},
+"Questions about an order? WhatsApp or email us and we will reply within one working day.": {
+"sv": "Frågor om en beställning? Skriv på WhatsApp eller mejla oss så svarar vi inom en arbetsdag.",
+"no": "Spørsmål om en bestilling? Send oss en melding på WhatsApp eller e-post, så svarer vi innen én arbeidsdag.",
+"da": "Spørgsmål om en bestilling? Skriv på WhatsApp eller e-mail, så svarer vi inden for én arbejdsdag."
+},
+"1. What we collect": {
+"sv": "1. Vad vi samlar in",
+"no": "1. Hva vi samler inn",
+"da": "1. Hvad vi indsamler"
+},
+"Your name, mobile number, email address, delivery address and gift message, so we can prepare, deliver and confirm your order.": {
+"sv": "Ditt namn, mobilnummer, e-postadress, leveransadress och hälsning, så att vi kan förbereda, leverera och bekräfta din beställning.",
+"no": "Navn, mobilnummer, e-postadresse, leveringsadresse og hilsen, slik at vi kan forberede, levere og bekrefte bestillingen din.",
+"da": "Dit navn, mobilnummer, e-mailadresse, leveringsadresse og hilsen, så vi kan forberede, levere og bekræfte din bestilling."
+},
+"2. How we use it": {
+"sv": "2. Hur vi använder dem",
+"no": "2. Hvordan vi bruker dem",
+"da": "2. Hvordan vi bruger dem"
+},
+"Only to fulfil your order, contact you about it, and — if you opt in — tell you when the next drop opens. We never sell your details.": {
+"sv": "Endast för att genomföra din beställning, kontakta dig om den och – om du samtycker – berätta när nästa släpp öppnar. Vi säljer aldrig dina uppgifter.",
+"no": "Kun for å gjennomføre bestillingen, kontakte deg om den og – hvis du samtykker – fortelle deg når neste slipp åpner. Vi selger aldri opplysningene dine.",
+"da": "Kun for at gennemføre din bestilling, kontakte dig om den og – hvis du giver samtykke – fortælle dig, når næste drop åbner. Vi sælger aldrig dine oplysninger."
+},
+"3. Payments": {
+"sv": "3. Betalningar",
+"no": "3. Betalinger",
+"da": "3. Betalinger"
+},
+"Card, FPX and Touch ’n Go eWallet payments are handled by our payment partner. We never see or store your full card number.": {
+"sv": "Betalningar med kort, FPX och Touch ’n Go eWallet hanteras av vår betalpartner. Vi ser eller sparar aldrig ditt fullständiga kortnummer.",
+"no": "Betalinger med kort, FPX og Touch ’n Go eWallet håndteres av betalingspartneren vår. Vi ser eller lagrer aldri hele kortnummeret ditt.",
+"da": "Betalinger med kort, FPX og Touch ’n Go eWallet håndteres af vores betalingspartner. Vi ser eller gemmer aldrig dit fulde kortnummer."
+},
+"4. Recipients": {
+"sv": "4. Mottagare",
+"no": "4. Mottakere",
+"da": "4. Modtagere"
+},
+"If you send a gift, we use the recipient’s name and address only to deliver that order.": {
+"sv": "Om du skickar en present använder vi mottagarens namn och adress endast för att leverera den beställningen.",
+"no": "Hvis du sender en gave, bruker vi mottakerens navn og adresse kun til å levere den bestillingen.",
+"da": "Hvis du sender en gave, bruger vi kun modtagerens navn og adresse til at levere den bestilling."
+},
+"5. Your rights": {
+"sv": "5. Dina rättigheter",
+"no": "5. Dine rettigheter",
+"da": "5. Dine rettigheder"
+},
+"Under Malaysia’s Personal Data Protection Act 2010 you may ask to access, correct or delete your data. Contact us and we will respond within 21 days.": {
+"sv": "Enligt Malaysias Personal Data Protection Act 2010 kan du begära att få se, rätta eller radera dina uppgifter. Kontakta oss så svarar vi inom 21 dagar.",
+"no": "I henhold til Malaysias Personal Data Protection Act 2010 kan du be om innsyn, retting eller sletting av opplysningene dine. Kontakt oss, så svarer vi innen 21 dager.",
+"da": "I henhold til Malaysias Personal Data Protection Act 2010 kan du anmode om indsigt i, rettelse eller sletning af dine oplysninger. Kontakt os, så svarer vi inden for 21 dage."
+},
+"Store controls": {
+"sv": "Butiksinställningar",
+"no": "Butikkinnstillinger",
+"da": "Butiksindstillinger"
+},
+"Hide store controls": {
+"sv": "Dölj butiksinställningar",
+"no": "Skjul butikkinnstillinger",
+"da": "Skjul butiksindstillinger"
+},
+"Preview of the admin switches the team will have. Changes apply to this page instantly.": {
+"sv": "Förhandsvisning av adminreglagen som teamet får. Ändringar gäller direkt på den här sidan.",
+"no": "Forhåndsvisning av adminbryterne teamet får. Endringer gjelder umiddelbart på denne siden.",
+"da": "Eksempel på de admin-kontakter, teamet får. Ændringer gælder med det samme på denne side."
+},
+"Countdown timer": {
+"sv": "Nedräkning",
+"no": "Nedtelling",
+"da": "Nedtælling"
+},
+"Pre-orders open": {
+"sv": "Förbeställningar öppna",
+"no": "Forhåndsbestillinger åpne",
+"da": "Forudbestillinger åbne"
+},
+"Drops · 50 boxes each": {
+"sv": "Släpp · 50 askar vardera",
+"no": "Slipp · 50 esker hver",
+"da": "Drops · 50 æsker hver"
+},
+"+5 sold": {
+"sv": "+5 sålda",
+"no": "+5 solgt",
+"da": "+5 solgt"
+},
+"Sell out": {
+"sv": "Sälj slut",
+"no": "Utsolgt",
+"da": "Udsolgt"
+},
+"Reset demo": {
+"sv": "Återställ demo",
+"no": "Tilbakestill demo",
+"da": "Nulstil demo"
+},
+"Pre-orders paused": {
+"sv": "Förbeställningar pausade",
+"no": "Forhåndsbestillinger satt på pause",
+"da": "Forudbestillinger sat på pause"
+},
+"Pre-orders closed": {
+"sv": "Förbeställningar stängda",
+"no": "Forhåndsbestillinger stengt",
+"da": "Forudbestillinger lukket"
+},
+"New orders then roll to the next weekend. After cutoff, orders can’t be changed or cancelled — we start proofing your dough.": {
+"sv": "Nya beställningar flyttas då till nästa helg. Efter sista dag kan beställningar inte ändras eller avbokas – då börjar vi jäsa din deg.",
+"no": "Nye bestillinger flyttes da til neste helg. Etter fristen kan bestillinger ikke endres eller avbestilles – da begynner vi å heve deigen din.",
+"da": "Nye bestillinger flyttes så til næste weekend. Efter fristen kan bestillinger ikke ændres eller annulleres – så begynder vi at hæve din dej."
+},
+"The gift": {
+"sv": "Presenten",
+"no": "Gaven",
+"da": "Gaven"
+},
+"The Signature Six ×": {
+"sv": "The Signature Six ×",
+"no": "The Signature Six ×",
+"da": "The Signature Six ×"
+},
+"Your order": {
+"sv": "Din beställning",
+"no": "Bestillingen din",
+"da": "Din bestilling"
+}
+},
+"rules": [
+[
+"(\\d{1,2})\\s*(am|pm)?\\s*–\\s*(\\d{1,2})\\s*(am|pm)",
+"g",
+"__TIME__"
+],
+[
+"\\bSat\\b",
+"g",
+{
+"sv": "lör",
+"no": "lør",
+"da": "lør"
+}
+],
+[
+"\\bJan\\b",
+"g",
+{
+"sv": "jan",
+"no": "jan",
+"da": "jan"
+}
+],
+[
+"\\bFeb\\b",
+"g",
+{
+"sv": "feb",
+"no": "feb",
+"da": "feb"
+}
+],
+[
+"\\bSun\\b",
+"g",
+{
+"sv": "sön",
+"no": "søn",
+"da": "søn"
+}
+],
+[
+"^(\\d+)/50 sold$",
+"",
+{
+"sv": "$1/50 sålda",
+"no": "$1/50 solgt",
+"da": "$1/50 solgt"
+}
+],
+[
+"^Drop (\\d+) orders close in$",
+"",
+{
+"sv": "Drop $1 stänger om",
+"no": "Drop $1 stenger om",
+"da": "Drop $1 lukker om"
+}
+],
+[
+"^Drop (\\d+) · Limited stock$",
+"",
+{
+"sv": "Drop $1 · Begränsat antal",
+"no": "Drop $1 · Begrenset antall",
+"da": "Drop $1 · Begrænset antal"
+}
+],
+[
+"^Drop (\\d+) · Pre-orders open$",
+"",
+{
+"sv": "Drop $1 · Förbeställning öppen",
+"no": "Drop $1 · Forhåndsbestilling åpen",
+"da": "Drop $1 · Forudbestilling åben"
+}
+],
+[
+"^Collection day · Drop (\\d+) weekend$",
+"",
+{
+"sv": "Hämtningsdag · Drop $1-helgen",
+"no": "Hentedag · Drop $1-helgen",
+"da": "Afhentningsdag · Drop $1-weekenden"
+}
+],
+[
+"^Delivery day · Drop (\\d+) weekend$",
+"",
+{
+"sv": "Leveransdag · Drop $1-helgen",
+"no": "Leveringsdag · Drop $1-helgen",
+"da": "Leveringsdag · Drop $1-weekenden"
+}
+],
+[
+"^You’re ordering for (.+?)\\. When a drop sells out or passes its cutoff, it closes and orders roll to the next weekend\\.$",
+"",
+{
+"sv": "Du beställer till $1. När ett släpp säljer slut eller passerar sista dag stänger det och beställningar flyttas till nästa helg.",
+"no": "Du bestiller til $1. Når et slipp blir utsolgt eller passerer fristen, stenger det og bestillinger flyttes til neste helg.",
+"da": "Du bestiller til $1. Når et drop bliver udsolgt eller passerer fristen, lukker det, og bestillinger flyttes til næste weekend."
+}
+],
+[
+"^Only a few boxes left for Drop (\\d+)\\. When it’s gone, new orders roll to the next weekend\\.$",
+"",
+{
+"sv": "Bara några askar kvar i Drop $1. När de är slut flyttas nya beställningar till nästa helg.",
+"no": "Bare noen få esker igjen i Drop $1. Når de er borte, flyttes nye bestillinger til neste helg.",
+"da": "Kun få æsker tilbage i Drop $1. Når de er væk, flyttes nye bestillinger til næste weekend."
+}
+],
+[
+"^Add to bag · RM (\\d+)$",
+"",
+{
+"sv": "Lägg i kassen · RM $1",
+"no": "Legg i handlekurven · RM $1",
+"da": "Læg i kurven · RM $1"
+}
+],
+[
+"^Pay RM (\\d+) securely$",
+"",
+{
+"sv": "Betala RM $1 säkert",
+"no": "Betal RM $1 trygt",
+"da": "Betal RM $1 sikkert"
+}
+],
+[
+"^Pre-order · Drop (\\d+)$",
+"",
+{
+"sv": "Förbeställ · Drop $1",
+"no": "Forhåndsbestill · Drop $1",
+"da": "Forudbestil · Drop $1"
+}
+],
+[
+"^Drop (\\d+) · sold out$",
+"",
+{
+"sv": "Drop $1 · slutsålt",
+"no": "Drop $1 · utsolgt",
+"da": "Drop $1 · udsolgt"
+}
+],
+[
+"^Drop (\\d+) · closed$",
+"",
+{
+"sv": "Drop $1 · stängt",
+"no": "Drop $1 · stengt",
+"da": "Drop $1 · lukket"
+}
+]
+]
+}
